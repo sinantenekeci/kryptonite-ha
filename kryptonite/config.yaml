@@ -1,0 +1,17 @@
+name: Kryptonite
+version: "0.1.0"
+slug: kryptonite
+description: Kryptonite paneli
+url: https://github.com/sinantenekeci/kryptonite-ha
+image: ghcr.io/sinantenekeci/kryptonite
+arch:
+  - aarch64
+ingress: true
+ingress_port: 8099
+panel_title: Kryptonite
+panel_icon: mdi:radar
+panel_admin: true
+watchdog: http://[HOST]:[PORT:8099]/health
+backup_exclude:
+  - "*/market"
+  - "*/market/*"
